@@ -20,7 +20,7 @@ Existen variantes de los momentos "simples". Por ejemplo :
 
 # Moda
 Si $X$ es una [[VariablesAleatorias|v.a.]] discreta con [[FuncionDeProbabilidad|función de probabilidad]] $f$, la moda de $X$ es el valor de la v.a. en el que se alcanza la máxima probabilidad.
-![[Excalidraw/Moda]]
+![[Moda]]
 La moda de una v.a. no tiene que coincidir necesariamente con el [[ValorEsperadoDiscreto|valor esperado]] $E(X)$, salvo que la distribución $f(x)$ sea simétrica.
 
 # Cuantiles

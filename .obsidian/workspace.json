@@ -11,10 +11,12 @@
             "id": "579f7e34b2e96ff5",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/Semestre3/RegionesTipo1en3D.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "RegionesTipo1en3D"
             }
           }
         ]
@@ -219,7 +221,6 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "hybrid-git-sync:Sync Now": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -232,6 +233,9 @@
   },
   "active": "57799c1e0e9b6761",
   "lastOpenFiles": [
+    "Excalidraw/Semestre3/CambioDeVariable.md",
+    "Excalidraw/Semestre3/RegionesTipo1en3D.md",
+    "Excalidraw/Semestre3",
     "TercerSemestre/Calculo3/Parcial3/TeoremaDeFubini.md",
     "TercerSemestre/Calculo3/Parcial4/IntegralesImpropias.md",
     "TercerSemestre/Calculo3/Parcial4/Integral_sobre_Regiones.md",
@@ -259,8 +263,6 @@
     "TercerSemestre/AlgebraLineal2/Parcial5/FormasBilineales.md",
     "TercerSemestre/AlgebraLineal2/Parcial5",
     "TercerSemestre/Datos_Algoritmos/Parcial2/Heap.md",
-    "TercerSemestre/AlgebraLineal2/Parcial4/OperadoresNormales.md",
-    "TercerSemestre/AlgebraLineal2/Parcial4/OperadorOrtogonal.md",
     "GraficasEjerciciosProba3.ipynb",
     "Tarea4Probabilidad.ipynb",
     "TercerSemestre/Probabilidad/Temario_Probabilidad.pdf",

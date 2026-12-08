@@ -3,7 +3,7 @@ Recordemos que una lista organiza una secuencia. Un árbol organiza una jerarqu�
 
 #### Definición:
 Un árbol es una estructura jerárquica finita de nodos conectados mediante enlaces **padre-hijo**. Tienen un nodo llamado **raíz** que no tiene un padre. Cada nodo tiene exactamente un padre y se alcanza desde la raíz mediante un único camino.
-![[Excalidraw/Arboles|Arboles]]
+![[Excalidraw/Semestre3/Arboles|Arboles]]
 
 Un árbol tiene muchos elementos:
 - Raíz.

@@ -4,7 +4,7 @@ Ya usamos `list` como una secuencia con acceso por índice. Ahora, estudiaremos 
 
 `list`: arreglo dinámico de referencias. En Python, las referencias ocupan posiciones contiguas. Es decir, que lo elementos están uno al lado del otro.
 ***Lista enlazada***: nodos y referencias. El orden lo determinan los enlaces, no la cercanía física de los nodos. Se usan "flechas" para indicar cual es el siguiente valor, sin necesidad de que estén uno al lado del otro.
-![[Excalidraw/Listas|Listas]]
+![[Excalidraw/Semestre3/Listas|Listas]]
 
 #### Definición:
 Una ***lista*** es una secuencia finita de elementos en la que importa la posición. Permite valores repetidos y no exige que estén ordenados por valor. Sus operaciones se describen sin fijar una representación en memoria.
