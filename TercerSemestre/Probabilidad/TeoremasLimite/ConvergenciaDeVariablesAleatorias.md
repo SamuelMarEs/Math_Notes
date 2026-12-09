@@ -16,6 +16,9 @@ Sea ${}\Omega=\{ \text{éxito, fracaso} \}{}$, y definamos ${}X_{n}(w)=\begin{ca
 Si definimos una nueva variable aleatoria ${}X(w)=0{}$ para todo ${}w{}$, entonces podemos decir que ${}X_{n}\to X{}$ cuando ${}n\to \infty{}$.
 
 #### Convergencia casi segura 
+
+^1e542c
+
 Sea ${}X_{1},X_{2},\dots{}$ una sucesión de variables aleatorias definidas en el mismo espacio de probabilidad ${}(\Omega,\mathcal{F},\mathbb{P}){}$, y sea ${}X{}$ otra variable en ese espacio. Decimos que ${}\{ X_{n} \}_{n\geq 1}{}$ converge casi seguramente (con probabilidad 1) si se cumple 
 $$
 \mathbb{P}(w\in \Omega :X_{n}(w)\to X(w))=1.
@@ -23,6 +26,9 @@ $$
 Esto implica que puede existir un subconjunto de ${}\Omega{}$ para el cual no se cumpla la convergencia, pero este tiene probabilidad 0.
 
 #### Convergencia en probabilidad
+
+^e8d236
+
 Decimos que ${}\{ X_{n} \}_{n\geq 1}{}$ converge a ${}X{}$ en probabilidad si 
 $$
 \lim_{ n \to \infty } \mathbb{P}(\lvert X_{n}-X \rvert > \varepsilon)=0,
@@ -38,3 +44,4 @@ Decimos que la sucesión ${}\{ X_{n} \}_{n\geq 1}{}$ converge en distribución a
 $$
 F_{Xn}(x)\to F_{X}(x),\quad\text{para }n\to \infty.
 $$
+Esta convergencia se denota como ${}X_{n}\xrightarrow[n\to \infty]{d}X{}$.
