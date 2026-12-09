@@ -18,5 +18,23 @@ Si definimos una nueva variable aleatoria ${}X(w)=0{}$ para todo ${}w{}$, entonc
 #### Convergencia casi segura 
 Sea ${}X_{1},X_{2},\dots{}$ una sucesión de variables aleatorias definidas en el mismo espacio de probabilidad ${}(\Omega,\mathcal{F},\mathbb{P}){}$, y sea ${}X{}$ otra variable en ese espacio. Decimos que ${}\{ X_{n} \}_{n\geq 1}{}$ converge casi seguramente (con probabilidad 1) si se cumple 
 $$
-\mathbb{P}(w\in \Omega :X_{n}(w)\to X)
+\mathbb{P}(w\in \Omega :X_{n}(w)\to X(w))=1.
+$$
+Esto implica que puede existir un subconjunto de ${}\Omega{}$ para el cual no se cumpla la convergencia, pero este tiene probabilidad 0.
+
+#### Convergencia en probabilidad
+Decimos que ${}\{ X_{n} \}_{n\geq 1}{}$ converge a ${}X{}$ en probabilidad si 
+$$
+\lim_{ n \to \infty } \mathbb{P}(\lvert X_{n}-X \rvert > \varepsilon)=0,
+$$
+o bien 
+$$
+\lim_{ n \to \infty } \mathbb{P}(\lvert X_{n}-X \rvert \leq\varepsilon)=1
+$$
+para todo ${}\varepsilon>0{}$.
+
+#### Convergencia en distribución
+Decimos que la sucesión ${}\{ X_{n} \}_{n\geq 1}{}$ converge en distribución a la v.a. ${}X{}$ si 
+$$
+F_{Xn}(x)\to F_{X}(x),\quad\text{para }n\to \infty.
 $$
